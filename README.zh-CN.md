@@ -1,8 +1,8 @@
 # 紧固件重量与报价换算
 
-SilverMount 维护的独立 JavaScript ES 模块，可在本地比较件价、箱价、千克价、公吨价和千件价。无第三方依赖，无网络请求。
+这个 JavaScript ES 模块可在本地比较件价、箱价、千克价、公吨价和千件价。无第三方依赖，无网络请求。
 
-[English](README.md) · [网页版计算工具](https://silvermount-boltscale.pages.dev/zh/)
+[English](README.md) · [网页版计算工具](https://boltscale.pages.dev/zh/)
 
 ## 使用
 

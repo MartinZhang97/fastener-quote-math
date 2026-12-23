@@ -1,8 +1,8 @@
 # fastener-quote-math
 
-A dependency-free ES module for comparing fastener prices by piece, carton, kilogram, metric tonne or thousand pieces. It also calculates order net weight, carton count and the last carton fill. Maintained by SilverMount.
+A dependency-free ES module for comparing fastener prices by piece, carton, kilogram, metric tonne or thousand pieces. It also calculates order net weight, carton count and the last carton fill.
 
-[中文说明](README.zh-CN.md) · [Related web calculator](https://silvermount-boltscale.pages.dev/)
+[中文说明](README.zh-CN.md) · [Related web calculator](https://boltscale.pages.dev/)
 
 ## Run locally
 
